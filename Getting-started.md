@@ -9,21 +9,25 @@ Right-click the Mouse Dictionary icon, click "Options" and open the settings scr
 
 <img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/01-options.png" width="300">
 
-If this is the first time for you, you'd be asked like this.
+If this is the first time for you, you'll be asked this.
 
-<img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/01-dialog.png" width="300">
+<img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/01-dialog.png" width="500">
 
 Click OK and create initial dictionary data. This dictionary is "ejdic-hand", which is public domain great English-Japanese data.
 
-<img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/01-importing-finished.png" width="300">
+<img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/01-importing-finished.png" width="500">
 
-Creating dictionary data has succeeded if you see this screen.
+Creating dictionary data has successfully installed if you see this screen.
+
+
+***
+
 
 Open a web page you like, and click this extension's icon.
 
 <img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/01-icon.png">
 
-You can experience the world fastest dictionary tool!
+Now you can experience the world's fastest dictionary tool!
 
 <img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/01-dict-default.gif" width="500">
 
@@ -31,30 +35,33 @@ You can experience the world fastest dictionary tool!
 
 One of the recommendations is "EIJIRO", which contains a large number of words and phrases!
 
-You can buy the data less than 486 yen, which is less than 5$!
+You can buy the data for 486 yen, which is less than $5!
 
 https://booth.pm/ja/items/777563
 
-Buy and download it. Extract the zip file so that you can get a file EIJIRO-1445.TXT.
+Buy and download it. Extract the zip file so that you can get the file EIJIRO-1445.TXT.
 
-In order to import this dictionary data, choose the options like this:
+
+***
+
+In order to import this dictionary data, choose the options below:
 
 * Choose file: the text file
 * Character set of dictionary data: Shift-JIS
-* Format of dictionary data: EIJIRO text data
+* Format of dictionary data: EIJIRO text data you bought
 
-<img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/01-eijiro-settings.png" width="300">
+<img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/01-eijiro-settings.png" width="500">
 
-And push the "LOAD" button.
+And click the "LOAD" button.
 
 It takes some time...
 
-<img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/01-eijiro-importing.png" width="300">
+<img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/01-eijiro-importing.png" width="500">
 
 Finished.
 
-<img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/01-eijiro-imported.png" width="300">
+<img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/01-eijiro-imported.png" width="500">
 
-You can now look up phrases really quickly without any trouble.
+You can now look up phrases at blazing fast speeds without any trouble.
 
-<img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/01-dict-eijiro.gif" width="500">
+<img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/01-dict-eijiro.gif" width="700">
