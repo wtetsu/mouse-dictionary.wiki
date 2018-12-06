@@ -47,8 +47,9 @@ Upload a PDF file to the site, and open as a Google document.
 # Customize(basics)
 From the options screen, you can customize basic settings easily.
 - Initial window position/size
-- Turn on/off Scroll bar
-- Font and background colors
+- Turn on/off the scroll bar
+- Change font size/color
+- Change background colors
 - And so on...
 
 # Customize(advanced)
@@ -61,12 +62,12 @@ Searching for images, synonyms, and collocations would really help your language
 
 ## How to customize the display
 
-Open "advanced settings" in the option screen, and change "Description" in "HTML templates" section.
+Open "advanced settings" in the options screen, and change "Description" in "HTML templates" section.
 
 <img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/02-description.png" width="600">
 
 
-## Example 1: Click head words and open Google image search
+## Example 1: Click headwords and open Google image search
 
 ```
 <div style="all:initial;cursor:inherit;font-family:'hiragino kaku gothic pro', meiryo, sans-serif;">
