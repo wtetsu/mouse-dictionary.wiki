@@ -2,23 +2,128 @@
 
 Open: `chrome://extensions/shortcuts`
 
-You can set a shortcut key whatever you want.
+You can set a shortcut key whatever you want. If you operate your mouse by the right hand, a shortcut key which you can push only by your left hand is recommended(e.g. ALT+Z)
+
 
 <img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/02-shortcut.png" width="600">
-
-if you operate your mouse by the right hand, a shortcut key which you can push only by your left hand is recommended(e.g. ALT+Z)
 
 
 # Maneuver the window
 
 ## Lock the display
+If you select some text, the display in the Mouse Dictionary window is locked. After that, double-click the window so that you can drag and select text in the window.
 
-## Copy text in the window
+This behavior is useful for:
+- lookup workds in the Mouse Dictionary window
+- copying the text in the Mouse Dictionary window
+
+<img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/02-lock.gif" width="600">
 
 ## Jump to corners
+Double-click the edges of the window.
 
+<img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/02-jump.gif" width="600">
 
 # Read PDF files
+You can use Mouse Dictionary even in PDF documents, by making a small effort!
 
-# Customize the display
+There are several ways.
+
+- PDF.js demo site
+- Dropbox
+- Google document
+
+## PDF.js demo site
+Open the PDF.js demo site.
+https://mozilla.github.io/pdf.js/web/viewer.html
+
+## Dropbox
+Upload a PDF file and open it via the Dropbox web interface.
+
+## Google document
+Upload a PDF file to the site, and open as a Google document.
+
+
+# Customize(basics)
+From the options screen, you can customize basic settings easily.
+- Initial window position/size
+- Turn on/off Scroll bar
+- Font and background colors
+- And so on...
+
+# Customize(advanced)
+
+You can even customize the display of the dictionary as you like. For example, it's fairly each to make head words clickable and have it open Google images search for the words.
+
+Searching for images, synonyms, and collocations would really help your language learning.
+
+<img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/02-customize-display.gif" width="600">
+
+## How to customize the display
+
+Open "advanced settings" in the option screen, and change "Description" in "HTML templates" section.
+
+<img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/02-description.png" width="600">
+
+
+## Example 1: Click head words and open Google image search
+
+```
+<div style="all:initial;cursor:inherit;font-family:'hiragino kaku gothic pro', meiryo, sans-serif;">
+  {{#words}}
+    {{^isShort}}
+      <span style="font-size:{{headFontSize}};font-weight:bold;color:{{headFontColor}}">
+        <a href="https://www.google.com/search?tbm=isch&q={{head}}" target="_blank" style="text-decoration:none;">{{head}}</a>
+      </span>
+      <br/>
+      <span style="font-size:{{descFontSize}};color:{{descFontColor}};">
+        {{{desc}}}
+      </span>
+    {{/isShort}}
+    {{#isShort}}
+      <span style="font-size:{{headFontSize}};font-weight:bold;color:{{headFontColor}}">
+        <a href="https://www.google.com/search?tbm=isch&q={{head}}" target="_blank" style="text-decoration:none;">{{head}}</a>
+      </span>
+      <span style="color:#505050;font-size:x-small;">{{shortDesc}}</span>
+    {{/isShort}}
+    {{^isLast}}
+      <br/><hr style="border:0;border-top:1px solid #E0E0E0;margin:0;height:1px;" />
+    {{/isLast}}
+  {{/words}}
+</div>
+```
+
+
+## Example 2: Search images, synonyms, collocations
+
+```
+<div style="all:initial;cursor:inherit;font-family:'hiragino kaku gothic pro', meiryo, sans-serif;">
+  {{#words}}
+    {{^isShort}}
+      <span style="font-size:{{headFontSize}};font-weight:bold;color:{{headFontColor}}">
+        <a href="https://www.google.com/search?tbm=isch&q={{head}}" target="_blank" style="text-decoration:none;">{{head}}</a>
+        <a href="http://www.freecollocation.com/search?word={{head}}" target="_blank" style="text-decoration:none;">🍪</a>
+        <a href="https://www.thesaurus.com/browse/{{head}}" target="_blank" style="text-decoration:none;">🍩</a>
+      </span>
+      <br/>
+      <span style="font-size:{{descFontSize}};color:{{descFontColor}};">
+        {{{desc}}}
+      </span>
+    {{/isShort}}
+    {{#isShort}}
+      <span style="font-size:{{headFontSize}};font-weight:bold;color:{{headFontColor}}">
+        <a href="https://www.google.com/search?tbm=isch&q={{head}}" target="_blank" style="text-decoration:none;">{{head}}</a>
+        <a href="http://www.freecollocation.com/search?word={{head}}" target="_blank" style="text-decoration:none;">🍪</a>
+        <a href="https://www.thesaurus.com/browse/{{head}}" target="_blank" style="text-decoration:none;">🍩</a>
+      </span>
+      <span style="color:#505050;font-size:x-small;">{{shortDesc}}</span>
+    {{/isShort}}
+    {{^isLast}}
+      <br/><hr style="border:0;border-top:1px solid #E0E0E0;margin:0;height:1px;" />
+    {{/isLast}}
+  {{/words}}
+</div>
+```
+
+
 
