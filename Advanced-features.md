@@ -2,7 +2,7 @@
 
 Open: `chrome://extensions/shortcuts`
 
-You can set a shortcut key as you like. If you usually operate your mouse by the right hand, a shortcut key which you can push only by your left hand is recommended(e.g. ALT+Z)
+You can set a shortcut key as you like. If you usually operate your mouse by the right hand, a recommendation is a shortcut key which you can push only by your left hand(e.g. ALT+Z)
 
 
 <img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/02-shortcut.png" width="600">
@@ -14,7 +14,7 @@ You can set a shortcut key as you like. If you usually operate your mouse by the
 If you select some text, the display in the Mouse Dictionary window is locked. After that, double-click the window so that you can drag and select text in the window.
 
 This behavior is useful for:
-- lookup workds in the Mouse Dictionary window
+- lookup words in the Mouse Dictionary window
 - copying the text in the Mouse Dictionary window
 
 <img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/02-lock.gif" width="600">
