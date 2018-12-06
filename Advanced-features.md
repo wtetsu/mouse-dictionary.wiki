@@ -2,7 +2,7 @@
 
 Open: `chrome://extensions/shortcuts`
 
-You can set a shortcut key whatever you want. If you operate your mouse by the right hand, a shortcut key which you can push only by your left hand is recommended(e.g. ALT+Z)
+You can set a shortcut key as you like. If you operate your mouse by the right hand, a shortcut key which you can push only by your left hand is recommended(e.g. ALT+Z)
 
 
 <img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/02-shortcut.png" width="600">
