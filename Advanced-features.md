@@ -56,7 +56,7 @@ From the options screen, you can customize basic settings easily.
 
 You can even customize the display of the dictionary as you like. For example, it's fairly easy to make head words clickable and have it open Google images search for the words.
 
-Searching for images, synonyms, and collocations would really help your language learning.
+Searching for images, synonyms, and collocations would really accelerate your language learning dramatically.
 
 <img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/02-customize-display.gif" width="600">
 
