@@ -66,6 +66,7 @@ Open "advanced settings" in the options screen, and change "Description" in "HTM
 
 <img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/02-description.png" width="600">
 
+In order to write templates, some knowledge of HTML is needed. So I offer some useful examples here, which you can use them just by copy-paste.
 
 ## Example 1: Click headwords and open Google image search
 
