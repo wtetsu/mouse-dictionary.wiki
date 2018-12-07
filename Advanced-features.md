@@ -37,12 +37,13 @@ There are several ways.
 Open the PDF.js demo site.
 https://mozilla.github.io/pdf.js/web/viewer.html
 
+Upload a PDF file and open it.
+
 ## Dropbox
 Upload a PDF file and open it via the Dropbox web interface.
 
 ## Google document
 Upload a PDF file to the site, and open as a Google document.
-
 
 # Customize(basics)
 From the options screen, you can customize basic settings easily.
