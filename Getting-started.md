@@ -33,6 +33,8 @@ Now you can experience the world's fastest dictionary tool!
 
 # Import other dictionaries
 
+## EIJIRO
+
 One of the recommendations is "EIJIRO", which contains a large number of words and phrases!
 
 You can buy the data for 486 yen, which is less than $5!
@@ -46,9 +48,9 @@ Buy and download it. Extract the zip file so that you can get the file EIJIRO-14
 
 In order to import this dictionary data, choose the options below:
 
-* Choose file: the text file
 * Character set of dictionary data: Shift-JIS
 * Format of dictionary data: EIJIRO text data you bought
+* Choose file: the EIJIRO text file you bought
 
 <img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/01-eijiro-settings.png" width="500">
 
@@ -65,3 +67,32 @@ Finished.
 You can now look up phrases at blazing fast speeds without any trouble.
 
 <img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/01-dict-eijiro.gif" width="700">
+
+
+
+## Webster's Unabridged English Dictionary
+
+English-English Dictionary data.
+
+You can download JSON format data, which you can import to Mouse Dictionary.
+
+https://github.com/adambom/dictionary
+
+(dictionary.json)
+
+License: Project Gutenberg License
+
+***
+
+In order to import this dictionary data, choose the options below:
+
+* Character set of dictionary data: UTF-8
+* Format of dictionary data: JSON
+* Choose file: dictionary.json
+
+
+## Other dictionary data
+Let me know if you know great dictionary data!
+
+
+
