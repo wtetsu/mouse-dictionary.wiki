@@ -101,8 +101,8 @@ In order to write templates, some knowledge of HTML is needed. So I offer some u
 <div style="all:initial;cursor:inherit;font-family:'hiragino kaku gothic pro', meiryo, sans-serif;">
   {{#words}}
     {{^isShort}}
-      <span style="font-size:{{headFontSize}};font-weight:bold;color:{{headFontColor}}">
-        <a href="https://www.google.com/search?tbm=isch&q={{head}}" target="_blank" style="text-decoration:none;">{{head}}</a>
+      <span style="font-size:{{headFontSize}};font-weight:bold;">
+        <a href="https://www.google.com/search?tbm=isch&q={{head}}" target="_blank" style="text-decoration:none;color:{{headFontColor}}">{{head}}</a>
         <a href="http://www.freecollocation.com/search?word={{head}}" target="_blank" style="text-decoration:none;">🍪</a>
         <a href="https://www.thesaurus.com/browse/{{head}}" target="_blank" style="text-decoration:none;">🍩</a>
       </span>
@@ -112,8 +112,8 @@ In order to write templates, some knowledge of HTML is needed. So I offer some u
       </span>
     {{/isShort}}
     {{#isShort}}
-      <span style="font-size:{{headFontSize}};font-weight:bold;color:{{headFontColor}}">
-        <a href="https://www.google.com/search?tbm=isch&q={{head}}" target="_blank" style="text-decoration:none;">{{head}}</a>
+      <span style="font-size:{{headFontSize}};font-weight:bold;">
+        <a href="https://www.google.com/search?tbm=isch&q={{head}}" target="_blank" style="text-decoration:none;color:{{headFontColor}};">{{head}}</a>
         <a href="http://www.freecollocation.com/search?word={{head}}" target="_blank" style="text-decoration:none;">🍪</a>
         <a href="https://www.thesaurus.com/browse/{{head}}" target="_blank" style="text-decoration:none;">🍩</a>
       </span>
