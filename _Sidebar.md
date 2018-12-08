@@ -1,4 +1,3 @@
 * [Home](Home)
-* **English**
-   * [Getting started](Getting-started)
-   * [Advanced features](Advanced-features)
+* [Getting started](Getting-started)
+* [Advanced features](Advanced-features)
