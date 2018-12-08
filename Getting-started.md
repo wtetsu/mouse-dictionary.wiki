@@ -92,14 +92,14 @@ In order to import this dictionary data, choose the options below:
 
 And click the "LOAD" button.
 
-<img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/01-webstar-settings.png" width="700">
+<img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/01-webstar-settings.png" width="400">
 
 
 Before you start using this data, you must turn on the settings below. Because the words in this dictionary data are all capitalized.
 
 "Lookup both capitalized and non-capitalized headers"
 
-<img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/01-webstar-capitalized.png" width="700">
+<img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/01-webstar-capitalized.png" width="400">
 
 ## Other dictionary data
 Let me know if you know great dictionary data!
