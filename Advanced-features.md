@@ -2,8 +2,7 @@
 
 Open: `chrome://extensions/shortcuts`
 
-You can set a shortcut key as you like. If you usually operate your mouse by the right hand, a recommendation is a shortcut key which you can push only by your left hand(e.g. ALT+Z)
-
+You can set customizable shortcut keys. If you are a right-handed mouse user, you can create left-handed shortcut keys. (e.g. ALT+Z)
 
 <img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/02-shortcut.png" width="600">
 
@@ -11,21 +10,21 @@ You can set a shortcut key as you like. If you usually operate your mouse by the
 # Maneuver the window
 
 ## Lock the display
-If you select some text, the display in the Mouse Dictionary window is locked. After that, double-click the window so that you can drag and select text in the window.
+If you select some text, the display in the Mouse Dictionary window is locked. Double-click the window so that you can drag and select text in the window.
 
 This behavior is useful for:
-- lookup words in the Mouse Dictionary window
+- looking up words in the Mouse Dictionary window
 - copying the text in the Mouse Dictionary window
 
 <img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/02-lock.gif" width="600">
 
-## Jump to corners
+## Jump to corners of the browser
 Double-click the edges of the window.
 
 <img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/02-jump.gif" width="600">
 
 # Read PDF files
-You can use Mouse Dictionary even in PDF documents, by making a small effort!
+You can use Mouse Dictionary even in PDF documents, with little effort!
 
 There are several ways.
 
@@ -45,17 +44,16 @@ Upload a PDF file and open it via the Dropbox web interface.
 ## Google document
 Upload a PDF file to the site, and open as a Google document.
 
-# Customize(basics)
-From the options screen, you can customize basic settings easily.
+# Customization(basics)
+From the options screen, you can easily customize basic settings.
 - Initial window position/size
 - Turn on/off the scroll bar
 - Change font size/color
 - Change background colors
 - And so on...
 
-# Customize(advanced)
-
-You can even customize the display of the dictionary as you like. For example, it's fairly easy to make head words clickable and have it open Google images search for the words.
+# Customization(advanced)
+You can even customize the display of the dictionary as you like. For example, it's fairly easy to make lookup words clickable and have it search for images on Google.
 
 Searching for images, synonyms, and collocations would really accelerate your language learning dramatically.
 
