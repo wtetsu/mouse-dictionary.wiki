@@ -48,9 +48,11 @@ Buy and download it. Extract the zip file so that you can get the file EIJIRO-14
 
 In order to import this dictionary data, choose the options below:
 
-* Character set of dictionary data: Shift-JIS
-* Format of dictionary data: EIJIRO text data you bought
-* Choose file: the EIJIRO text file you bought
+| Option                           | Value            |
+| -------------------------------- | ---------------- |
+| Character set of dictionary data | Shift-JIS        |
+| Format of dictionary data        | EIJIRO text data |
+| Choose file                      | EIJIRO-1445.TXT  |
 
 <img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/01-eijiro-settings.png" width="500">
 
@@ -86,9 +88,13 @@ License: Project Gutenberg License
 
 In order to import this dictionary data, choose the options below:
 
-* Character set of dictionary data: UTF-8
-* Format of dictionary data: JSON
-* Choose file: dictionary.json
+| Option                           | Value           |
+| -------------------------------- | --------------- |
+| Character set of dictionary data | UTF-8           |
+| Format of dictionary data        | JSON            |
+| Choose file                      | dictionary.json |
+
+
 
 And click the "LOAD" button.
 
