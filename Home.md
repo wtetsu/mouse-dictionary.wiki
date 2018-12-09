@@ -14,4 +14,6 @@ Here are the user manuals
 
 ---
 
+<kbd>
 <img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/01-dict-eijiro.gif" width="700">
+</kbd>
