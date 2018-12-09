@@ -34,6 +34,7 @@ Now you can experience the world's fastest dictionary tool!
 # Import other dictionaries
 
 ## EIJIRO
+English-Japanese Dictionary data
 
 One of the recommendations is "EIJIRO", which contains a large number of words and phrases!
 
