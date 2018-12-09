@@ -2,6 +2,7 @@
 
 - [For Chrome](https://chrome.google.com/webstore/detail/mouse-dictionary/dnclbikcihnpjohihfcmmldgkjnebgnj)
 - [For Firefox](https://addons.mozilla.org/ja/firefox/addon/mousedictionary/)
+- [For Chrome(Beta) ... **Japanese-English is available!**](https://chrome.google.com/webstore/detail/mouse-dictionarybeta/ehebancbhejilcmjkoaiphmponbmgbeb)
 
 # Create dictionary data
 
