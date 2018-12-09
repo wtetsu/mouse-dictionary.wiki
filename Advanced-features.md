@@ -4,7 +4,7 @@ Open: `chrome://extensions/shortcuts`
 
 You can set customizable shortcut keys. If you are a right-handed mouse user, you can create left-handed shortcut keys. (e.g. ALT+Z)
 
-<img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/02-shortcut.png" width="600">
+<kbd><img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/02-shortcut.png" width="600"></kbd>
 
 
 # Maneuver the window
@@ -16,12 +16,12 @@ This behavior is useful for:
 - looking up words in the Mouse Dictionary window
 - copying the text in the Mouse Dictionary window
 
-<img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/02-lock.gif" width="600">
+<kbd><img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/02-lock.gif" width="600"></kbd>
 
 ## Jump to corners of the browser
 Double-click the edges of the window.
 
-<img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/02-jump.gif" width="600">
+<kbd><img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/02-jump.gif" width="600"></kbd>
 
 # Read PDF files
 You can use Mouse Dictionary even in PDF documents, with little effort!
@@ -57,13 +57,13 @@ You can even customize the display of the dictionary as you like. For example, i
 
 Searching for images, synonyms, and collocations would really accelerate your language learning dramatically.
 
-<img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/02-customize-display.gif" width="600">
+<kbd><img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/02-customize-display.gif" width="600"></kbd>
 
 ## How to customize the display
 
 Open "advanced settings" in the options screen, and change "Description" in "HTML templates" section.
 
-<img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/02-description.png" width="600">
+<kbd><img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/02-description.png" width="600"></kbd>
 
 In order to write templates, some knowledge of HTML is needed. So I offer some useful examples here, which you can use them just by copy-paste.
 
