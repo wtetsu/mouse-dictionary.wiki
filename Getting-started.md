@@ -7,15 +7,15 @@
 
 Right-click the Mouse Dictionary icon, click "Options" and open the settings screen.
 
-<img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/01-options.png" width="300">
+<kbd><img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/01-options.png" width="300"></kbd>
 
 If this is the first time for you, you'll be asked this.
 
-<img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/01-dialog.png" width="500">
+<kbd><img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/01-dialog.png" width="500"></kbd>
 
 Click OK and create initial dictionary data. This dictionary is "ejdic-hand", which is public domain great English-Japanese data.
 
-<img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/01-importing-finished.png" width="500">
+<kbd><img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/01-importing-finished.png" width="500"></kbd>
 
 Creating dictionary data has successfully installed if you see this screen.
 
@@ -25,11 +25,11 @@ Creating dictionary data has successfully installed if you see this screen.
 
 Open a web page you like, and click this extension's icon.
 
-<img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/01-icon.png">
+<kbd><img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/01-icon.png"></kbd>
 
 Now you can experience the world's fastest dictionary tool!
 
-<img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/01-dict-default.gif" width="500">
+<kbd><img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/01-dict-default.gif" width="500"></kbd>
 
 # Import other dictionaries
 
@@ -55,22 +55,21 @@ In order to import this dictionary data, choose the options below:
 | Format of dictionary data        | EIJIRO text data |
 | Choose file                      | EIJIRO-1445.TXT  |
 
-<img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/01-eijiro-settings.png" width="500">
+<kbd><img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/01-eijiro-settings.png" width="500"></kbd>
 
 And click the "LOAD" button.
 
 It takes some time...
 
-<img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/01-eijiro-importing.png" width="500">
+<kbd><img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/01-eijiro-importing.png" width="500"></kbd>
 
 Finished.
 
-<img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/01-eijiro-imported.png" width="500">
+<kbd><img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/01-eijiro-imported.png" width="500"></kbd>
 
 You can now look up phrases at blazing fast speeds without any trouble.
 
-<img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/01-dict-eijiro.gif" width="700">
-
+<kbd><img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/01-dict-eijiro.gif" width="700"></kbd>
 
 
 ## Webster's Unabridged English Dictionary
@@ -99,17 +98,15 @@ In order to import this dictionary data, choose the options below:
 
 And click the "LOAD" button.
 
-<img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/01-webstar-settings.png" width="400">
+<kbd><img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/01-webstar-settings.png" width="400"></kbd>
 
 
 Before you start using this data, you must turn on the settings below. Because the words in this dictionary data are all capitalized.
 
 "Lookup both capitalized and non-capitalized headers"
 
-<img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/01-webstar-capitalized.png" width="400">
+<kbd><img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/01-webstar-capitalized.png" width="400"></kbd>
 
 ## Other dictionary data
 Let me know if you know great dictionary data!
-
-
 
