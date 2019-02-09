@@ -1,4 +1,4 @@
-- [Chrome拡張の高速な英語辞書ツールをつくりました](https://qiita.com/wtetsu/items/c43232c6c44918e977c9)(A japanese tutorial)
+- [Chrome拡張の高速な英語辞書ツールをつくりました](https://qiita.com/wtetsu/items/c43232c6c44918e977c9)(A Japanese tutorial)
 
 ----
 
