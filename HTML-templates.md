@@ -1,5 +1,16 @@
 # Parameters
 
+##
+| Parameter       | Assigned value                            | Example                           |
+| --------------- | ----------------------------------------- | --------------------------------- |
+| backgroundColor | A config value of dialog background color | "#FFFFFF"                         |
+| width           | A config value of dialog width            | 300                               |
+| height          | A config value of dialog height           | 400                               |
+| scroll          | A CSS value for overflow property         | "scroll"                          |
+| systemStyles    |                                           | "border-radius: 5px 5px 5px 5px;" |
+
+
+##
 | Parameter     | Assigned value                                 | Example   |
 | ------------- | ---------------------------------------------- | --------- |
 | head          | a headword string                              |           |
