@@ -2,8 +2,6 @@
 
 Open "advanced settings" in the options screen, and change "Description" in "HTML templates" section.
 
-<kbd><img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/02-description.png" width="600"></kbd>
-
 # Examples
 ## Example 1: Click headwords and open Google image search
 
