@@ -2,6 +2,11 @@
 
 Open "advanced settings" in the options screen, and change "Description" in "HTML templates" section.
 
+Mouse Dictionary employes [mustache](http://mustache.github.io/mustache.5.html) style template
+(It internally uses [Hogan.js](http://twitter.github.io/hogan.js/))
+
+
+
 # Examples
 ## Example 1: Click headwords and open Google image search
 
