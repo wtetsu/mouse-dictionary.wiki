@@ -90,7 +90,7 @@ Mouse Dictionary employes [mustache](http://mustache.github.io/mustache.5.html) 
 | ------------- | ---------------------------------------------- | --------- |
 | head          | a headword string                              |           |
 | desc          | description of the headword                    |           |
-| isShort       | true if the headword is less than 3 letters    | true      |
+| isShort       | true if the headword is less than 2 letters    | true      |
 | shortDesc     | a Shortened description string upto 30 letters |           |
 | headFontColor | A config value of headword font color          | "#000088" |
 | descFontColor | A config value of description font color       | "#101010" |
