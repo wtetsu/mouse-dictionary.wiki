@@ -11,22 +11,22 @@ Mouse Dictionary employes [mustache](http://mustache.github.io/mustache.5.html) 
 ## Example 1: Click headwords and open Google image search
 
 ```
-<div style="all:initial;cursor:inherit;font-family:'hiragino kaku gothic pro', meiryo, sans-serif;">
+<div style="{{cssReset}};all:initial;cursor:inherit;font-family:'hiragino kaku gothic pro', meiryo, sans-serif;">
   {{#words}}
     {{^isShort}}
-      <span style="font-size:{{headFontSize}};font-weight:bold;color:{{headFontColor}}">
+      <span style="{{cssReset}};font-size:{{headFontSize}};font-weight:bold;color:{{headFontColor}}">
         <a href="https://www.google.com/search?tbm=isch&q={{head}}" target="_blank" style="text-decoration:none;">{{head}}</a>
       </span>
       <br/>
-      <span style="font-size:{{descFontSize}};color:{{descFontColor}};">
+      <span style="{{cssReset}};font-size:{{descFontSize}};color:{{descFontColor}};">
         {{{desc}}}
       </span>
     {{/isShort}}
     {{#isShort}}
-      <span style="font-size:{{headFontSize}};font-weight:bold;color:{{headFontColor}}">
+      <span style="{{cssReset}};font-size:{{headFontSize}};font-weight:bold;color:{{headFontColor}}">
         <a href="https://www.google.com/search?tbm=isch&q={{head}}" target="_blank" style="text-decoration:none;">{{head}}</a>
       </span>
-      <span style="color:#505050;font-size:x-small;">{{shortDesc}}</span>
+      <span style="{{cssReset}};color:#505050;font-size:x-small;">{{shortDesc}}</span>
     {{/isShort}}
     {{^isLast}}
       <br/><hr style="border:0;border-top:1px solid #E0E0E0;margin:0;height:1px;" />
@@ -39,28 +39,28 @@ Mouse Dictionary employes [mustache](http://mustache.github.io/mustache.5.html) 
 ## Example 2: Search images, synonyms, collocations
 
 ```
-<div style="all:initial;cursor:inherit;font-family:'hiragino kaku gothic pro', meiryo, sans-serif;">
+<div style="{{cssReset}};all:initial;cursor:inherit;font-family:'hiragino kaku gothic pro', meiryo, sans-serif;">
   {{#words}}
     {{^isShort}}
-      <span style="font-size:{{headFontSize}};font-weight:bold;">
+      <span style="{{cssReset}};font-size:{{headFontSize}};font-weight:bold;">
         <a href="https://www.google.com/search?tbm=isch&q={{head}}" target="_blank" style="text-decoration:none;color:{{headFontColor}}">{{head}}</a>
         <a href="http://www.freecollocation.com/search?word={{head}}" target="_blank" style="text-decoration:none;">🍪</a>
         <a href="https://www.thesaurus.com/browse/{{head}}" target="_blank" style="text-decoration:none;">🍩</a>
         <a href="https://skell.sketchengine.co.uk/run.cgi/wordsketch?lpos=&query={{head}}" target="_blank" style="text-decoration:none;">🍮</a>
       </span>
       <br/>
-      <span style="font-size:{{descFontSize}};color:{{descFontColor}};">
+      <span style="{{cssReset}};font-size:{{descFontSize}};color:{{descFontColor}};">
         {{{desc}}}
       </span>
     {{/isShort}}
     {{#isShort}}
-      <span style="font-size:{{headFontSize}};font-weight:bold;">
+      <span style="{{cssReset}};font-size:{{headFontSize}};font-weight:bold;">
         <a href="https://www.google.com/search?tbm=isch&q={{head}}" target="_blank" style="text-decoration:none;color:{{headFontColor}};">{{head}}</a>
         <a href="http://www.freecollocation.com/search?word={{head}}" target="_blank" style="text-decoration:none;">🍪</a>
         <a href="https://www.thesaurus.com/browse/{{head}}" target="_blank" style="text-decoration:none;">🍩</a>
         <a href="https://skell.sketchengine.co.uk/run.cgi/wordsketch?lpos=&query={{head}}" target="_blank" style="text-decoration:none;">🍮</a>
       </span>
-      <span style="color:#505050;font-size:x-small;">{{shortDesc}}</span>
+      <span style="{{cssReset}};color:#505050;font-size:x-small;">{{shortDesc}}</span>
     {{/isShort}}
     {{^isLast}}
       <br/><hr style="border:0;border-top:1px solid #E0E0E0;margin:0;height:1px;" />
@@ -96,3 +96,5 @@ Mouse Dictionary employes [mustache](http://mustache.github.io/mustache.5.html) 
 | descFontColor | A config value of description font color       | "#101010" |
 | headFontSize  | A config value of headword font size           | "small"   |
 | descFontSize  | A config value of headword font size           | "small"   |
+| cssReset      | CSS values for reseting styles | "margin:0;padding:0;border:0;vertical-align:baseline;line-height:normal;" |
+
