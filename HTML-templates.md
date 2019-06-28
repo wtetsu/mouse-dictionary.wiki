@@ -5,7 +5,7 @@ Open "advanced settings" in the options screen, and change "Description" in "HTM
 Mouse Dictionary employes [mustache](http://mustache.github.io/mustache.5.html) style template
 (It internally uses [Hogan.js](http://twitter.github.io/hogan.js/))
 
-
+In order to customize the templates, some knowledge of HTML is required. I offer some useful examples here, which you can use them just by copy-paste.
 
 # Examples
 ## Example 1: Click headwords and open Google image search
@@ -88,13 +88,20 @@ Mouse Dictionary employes [mustache](http://mustache.github.io/mustache.5.html) 
 
 | Parameter     | Assigned value                                 | Example   |
 | ------------- | ---------------------------------------------- | --------- |
-| head          | a headword string                              |           |
-| desc          | description of the headword                    |           |
-| isShort       | true if the headword is less than 2 letters    | true      |
-| shortDesc     | a Shortened description string upto 30 letters |           |
+| words         | A list of a set of a headword and description. | See below |
 | headFontColor | A config value of headword font color          | "#000088" |
 | descFontColor | A config value of description font color       | "#101010" |
 | headFontSize  | A config value of headword font size           | "small"   |
 | descFontSize  | A config value of headword font size           | "small"   |
 | cssReset      | CSS values for reseting styles | "margin:0;padding:0;border:0;vertical-align:baseline;line-height:normal;" |
+
+
+Each word:
+
+| Parameter     | Assigned value                                  | Example   |
+| ------------- | ----------------------------------------------- | --------- |
+| head          | A headword string                               |           |
+| desc          | A description of the headword                   |           |
+| isShort       | True if the headword is less than 2 letters     | true      |
+| shortDesc     | A Shortened description string up to 30 letters |           |
 
