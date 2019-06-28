@@ -53,9 +53,14 @@ From the options screen, you can easily customize basic settings.
 - And so on...
 
 # Customization(advanced)
-You can even customize the display of the dictionary as you like. For example, it's fairly easy to make lookup words clickable and have it search for images on Google.
 
-Searching for images, synonyms, and collocations would really accelerate your language learning dramatically.
+You can even customize the display of the dictionary as you like. Here are some examples which are suitable for language learners.
+
+* Click and open Google image search
+* Click and search synonyms/antonyms
+* Click and search collocations
+
+These can accelerate your language learning dramatically.
 
 <kbd><img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/02-customize-display.gif" width="600"></kbd>
 
@@ -65,68 +70,7 @@ Open "advanced settings" in the options screen, and change "Description" in "HTM
 
 <kbd><img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/02-description.png" width="600"></kbd>
 
-In order to write templates, some knowledge of HTML is needed. So I offer some useful examples here, which you can use them just by copy-paste.
+In order to write templates, some knowledge of HTML is needed. 
 
-## Example 1: Click headwords and open Google image search
-
-```
-<div style="all:initial;cursor:inherit;font-family:'hiragino kaku gothic pro', meiryo, sans-serif;">
-  {{#words}}
-    {{^isShort}}
-      <span style="font-size:{{headFontSize}};font-weight:bold;color:{{headFontColor}}">
-        <a href="https://www.google.com/search?tbm=isch&q={{head}}" target="_blank" style="text-decoration:none;">{{head}}</a>
-      </span>
-      <br/>
-      <span style="font-size:{{descFontSize}};color:{{descFontColor}};">
-        {{{desc}}}
-      </span>
-    {{/isShort}}
-    {{#isShort}}
-      <span style="font-size:{{headFontSize}};font-weight:bold;color:{{headFontColor}}">
-        <a href="https://www.google.com/search?tbm=isch&q={{head}}" target="_blank" style="text-decoration:none;">{{head}}</a>
-      </span>
-      <span style="color:#505050;font-size:x-small;">{{shortDesc}}</span>
-    {{/isShort}}
-    {{^isLast}}
-      <br/><hr style="border:0;border-top:1px solid #E0E0E0;margin:0;height:1px;" />
-    {{/isLast}}
-  {{/words}}
-</div>
-```
-
-
-## Example 2: Search images, synonyms, collocations
-
-```
-<div style="all:initial;cursor:inherit;font-family:'hiragino kaku gothic pro', meiryo, sans-serif;">
-  {{#words}}
-    {{^isShort}}
-      <span style="font-size:{{headFontSize}};font-weight:bold;">
-        <a href="https://www.google.com/search?tbm=isch&q={{head}}" target="_blank" style="text-decoration:none;color:{{headFontColor}}">{{head}}</a>
-        <a href="http://www.freecollocation.com/search?word={{head}}" target="_blank" style="text-decoration:none;">🍪</a>
-        <a href="https://www.thesaurus.com/browse/{{head}}" target="_blank" style="text-decoration:none;">🍩</a>
-        <a href="https://skell.sketchengine.co.uk/run.cgi/wordsketch?lpos=&query={{head}}" target="_blank" style="text-decoration:none;">🍮</a>
-      </span>
-      <br/>
-      <span style="font-size:{{descFontSize}};color:{{descFontColor}};">
-        {{{desc}}}
-      </span>
-    {{/isShort}}
-    {{#isShort}}
-      <span style="font-size:{{headFontSize}};font-weight:bold;">
-        <a href="https://www.google.com/search?tbm=isch&q={{head}}" target="_blank" style="text-decoration:none;color:{{headFontColor}};">{{head}}</a>
-        <a href="http://www.freecollocation.com/search?word={{head}}" target="_blank" style="text-decoration:none;">🍪</a>
-        <a href="https://www.thesaurus.com/browse/{{head}}" target="_blank" style="text-decoration:none;">🍩</a>
-        <a href="https://skell.sketchengine.co.uk/run.cgi/wordsketch?lpos=&query={{head}}" target="_blank" style="text-decoration:none;">🍮</a>
-      </span>
-      <span style="color:#505050;font-size:x-small;">{{shortDesc}}</span>
-    {{/isShort}}
-    {{^isLast}}
-      <br/><hr style="border:0;border-top:1px solid #E0E0E0;margin:0;height:1px;" />
-    {{/isLast}}
-  {{/words}}
-</div>
-```
-
-
-
+More details:
+[HTML templates](HTML-templates)
