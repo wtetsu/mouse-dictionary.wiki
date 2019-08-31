@@ -7,6 +7,12 @@ Mouse Dictionary employes [mustache](http://mustache.github.io/mustache.5.html) 
 
 In order to customize the templates, some knowledge of HTML is required. I offer some useful examples here, which you can use them just by copy-paste.
 
+----
+
+![md_03](https://user-images.githubusercontent.com/515948/64059400-d821d500-cbf6-11e9-8305-c6e0d8c12807.gif)
+
+----
+
 # Examples
 ## Example 1: Click headwords and open Google image search
 
