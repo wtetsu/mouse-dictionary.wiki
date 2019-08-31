@@ -9,6 +9,12 @@ In order to customize the templates, some knowledge of HTML is required. I offer
 
 ----
 
+For example, these can accelerate your language learning dramatically:
+
+- Click and open Google image search
+- Click and search synonyms/antonyms
+- Click and search collocations
+
 ![md_03](https://user-images.githubusercontent.com/515948/64059400-d821d500-cbf6-11e9-8305-c6e0d8c12807.gif)
 
 ----
