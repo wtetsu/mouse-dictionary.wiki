@@ -2,11 +2,12 @@
 
 ## Summary
 
-| Dictionary                                          | Remarks      | Load settings      | License                   |
-| --------------------------------------------------- | ------------ | ------------------ | ------------------------- |
-| [英辞郎(EIJIRO)](https://booth.pm/ja/items/777563)  | 英日(EN-JA ) | Shift-JIS + EIJIRO | Need to buy               |
-| [EDICT](https://mouse-dictionary.netlify.com/data/) | 日英(JA-EN)  | UTF-8 + TSV        | CC BY-SA 3.0              |
-| [Webster](https://github.com/adambom/dictionary/)   | 英英(EN-EN ) | UTF-8 + JSON       | Project Gutenberg License |
+| Dictionary                                             | Remarks      | Load settings      | License                   |
+| ------------------------------------------------------ | ------------ | ------------------ | ------------------------- |
+| [英辞郎(EIJIRO)](https://booth.pm/ja/items/777563)     | 英日(EN-JA ) | Shift-JIS + EIJIRO | Need to buy               |
+| [EDICT](https://mouse-dictionary.netlify.com/data/)    | 日英(JA-EN)  | UTF-8 + TSV        | CC BY-SA 3.0              |
+| [Webster](https://github.com/adambom/dictionary/)      | 英英(EN-EN ) | UTF-8 + JSON       | Project Gutenberg License |
+| [略語郎(RYAKUGORO)](https://booth.pm/ja/items/1547490) | 英日(EN-JA ) | Shift-JIS + EIJIRO | Need to buy               |
 
 ## EIJIRO
 
@@ -78,6 +79,14 @@ Before you start using this data, you must turn on the settings below. Because t
 
 <kbd><img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/01-webstar-capitalized.png" width="400"></kbd>
 
+## RYAKUGORO
+
+English-Japanese abbreviations and acronyms dictionary.
+
+https://booth.pm/ja/items/1547490
+
+
 ## Other dictionary data
 
 Let me know if you know great dictionary data!
+
