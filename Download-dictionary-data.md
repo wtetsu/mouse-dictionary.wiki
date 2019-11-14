@@ -6,7 +6,7 @@
 | ------------------------------------------------------ | ------------ | ------------------ | ------------------------- |
 | [英辞郎(EIJIRO)](https://booth.pm/ja/items/777563)     | 英日(EN-JA ) | Shift-JIS + EIJIRO | Need to buy               |
 | [EDICT](https://mouse-dictionary.netlify.com/data/)    | 日英(JA-EN)  | UTF-8 + TSV        | CC BY-SA 3.0              |
-| [Webster](https://github.com/adambom/dictionary/)      | 英英(EN-EN ) | UTF-8 + JSON       | Project Gutenberg License |
+| [Webster](https://github.com/matthewreagan/WebstersEnglishDictionary)      | 英英(EN-EN ) | UTF-8 + JSON       | Project Gutenberg License |
 | [略語郎(RYAKUGORO)](https://booth.pm/ja/items/1547490) | 英日(EN-JA ) | Shift-JIS + EIJIRO | Need to buy               |
 
 ## EIJIRO
@@ -53,7 +53,7 @@ English-English Dictionary data.
 
 You can download JSON format data, which you can import to Mouse Dictionary.
 
-https://github.com/adambom/dictionary
+https://github.com/matthewreagan/WebstersEnglishDictionary
 
 (dictionary.json)
 
@@ -72,12 +72,6 @@ In order to import this dictionary data, choose the options below:
 And click the "LOAD" button.
 
 <kbd><img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/01-webstar-settings.png" width="400"></kbd>
-
-Before you start using this data, you must turn on the settings below. Because the words in this dictionary data are all capitalized.
-
-"Lookup both capitalized and non-capitalized headers"
-
-<kbd><img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/01-webstar-capitalized.png" width="400"></kbd>
 
 ## RYAKUGORO
 
