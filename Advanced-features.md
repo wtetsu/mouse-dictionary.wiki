@@ -72,7 +72,7 @@ Open "advanced settings" in the options screen, and change "Description" in "HTM
 <img src="https://user-images.githubusercontent.com/515948/69479008-f553f180-0e3b-11ea-8aa4-a1671de849c0.png"/>
 </kbd>
 
-In order to write templates, some knowledge of HTML is needed. 
+In order to write templates, some knowledge of HTML is needed. But If you wrote your own templates, you can make the most of Mouse Dictionary, and that accelerates your language leaning!
 
 More details:
 [HTML templates](HTML-templates)
