@@ -68,7 +68,9 @@ These can accelerate your language learning dramatically.
 
 Open "advanced settings" in the options screen, and change "Description" in "HTML templates" section.
 
-<kbd><img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/02-description.png" width="600"></kbd>
+<kbd>
+<img src="https://user-images.githubusercontent.com/515948/69479008-f553f180-0e3b-11ea-8aa4-a1671de849c0.png"/>
+</kbd>
 
 In order to write templates, some knowledge of HTML is needed. 
 
