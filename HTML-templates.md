@@ -22,12 +22,12 @@ For example, these can accelerate your language learning dramatically:
 # Examples
 ## Example 1: Click headwords and open Google image search
 
-```
+```html
 <div style="{{cssReset}};all:initial;cursor:inherit;font-family:'hiragino kaku gothic pro', meiryo, sans-serif;">
   {{#words}}
     {{^isShort}}
       <span style="{{cssReset}};font-size:{{headFontSize}};font-weight:bold;color:{{headFontColor}}">
-        <a href="https://www.google.com/search?tbm=isch&q={{head}}" target="_blank" style="text-decoration:none;">{{head}}</a>
+        <a href="https://www.google.com/search?tbm=isch&amp;q={{head}}" target="_blank" style="text-decoration:none;">{{head}}</a>
       </span>
       <br/>
       <span style="{{cssReset}};font-size:{{descFontSize}};color:{{descFontColor}};">
@@ -36,7 +36,7 @@ For example, these can accelerate your language learning dramatically:
     {{/isShort}}
     {{#isShort}}
       <span style="{{cssReset}};font-size:{{headFontSize}};font-weight:bold;color:{{headFontColor}}">
-        <a href="https://www.google.com/search?tbm=isch&q={{head}}" target="_blank" style="text-decoration:none;">{{head}}</a>
+        <a href="https://www.google.com/search?tbm=isch&amp;q={{head}}" target="_blank" style="text-decoration:none;">{{head}}</a>
       </span>
       <span style="{{cssReset}};color:#505050;font-size:x-small;">{{shortDesc}}</span>
     {{/isShort}}
@@ -50,15 +50,15 @@ For example, these can accelerate your language learning dramatically:
 
 ## Example 2: Search images, synonyms, collocations
 
-```
+```html
 <div style="{{cssReset}};all:initial;cursor:inherit;font-family:'hiragino kaku gothic pro', meiryo, sans-serif;">
   {{#words}}
     {{^isShort}}
       <span style="{{cssReset}};font-size:{{headFontSize}};font-weight:bold;">
-        <a href="https://www.google.com/search?tbm=isch&q={{head}}" target="_blank" style="text-decoration:none;color:{{headFontColor}}">{{head}}</a>
+        <a href="https://www.google.com/search?tbm=isch&amp;q={{head}}" target="_blank" style="text-decoration:none;color:{{headFontColor}}">{{head}}</a>
         <a href="http://www.freecollocation.com/search?word={{head}}" target="_blank" style="text-decoration:none;">🍪</a>
         <a href="https://www.thesaurus.com/browse/{{head}}" target="_blank" style="text-decoration:none;">🍩</a>
-        <a href="https://skell.sketchengine.co.uk/run.cgi/wordsketch?lpos=&query={{head}}" target="_blank" style="text-decoration:none;">🍮</a>
+        <a href="https://skell.sketchengine.co.uk/run.cgi/wordsketch?lpos=&amp;query={{head}}" target="_blank" style="text-decoration:none;">🍮</a>
       </span>
       <br/>
       <span style="{{cssReset}};font-size:{{descFontSize}};color:{{descFontColor}};">
@@ -67,10 +67,10 @@ For example, these can accelerate your language learning dramatically:
     {{/isShort}}
     {{#isShort}}
       <span style="{{cssReset}};font-size:{{headFontSize}};font-weight:bold;">
-        <a href="https://www.google.com/search?tbm=isch&q={{head}}" target="_blank" style="text-decoration:none;color:{{headFontColor}};">{{head}}</a>
+        <a href="https://www.google.com/search?tbm=isch&amp;q={{head}}" target="_blank" style="text-decoration:none;color:{{headFontColor}};">{{head}}</a>
         <a href="http://www.freecollocation.com/search?word={{head}}" target="_blank" style="text-decoration:none;">🍪</a>
         <a href="https://www.thesaurus.com/browse/{{head}}" target="_blank" style="text-decoration:none;">🍩</a>
-        <a href="https://skell.sketchengine.co.uk/run.cgi/wordsketch?lpos=&query={{head}}" target="_blank" style="text-decoration:none;">🍮</a>
+        <a href="https://skell.sketchengine.co.uk/run.cgi/wordsketch?lpos=&amp;query={{head}}" target="_blank" style="text-decoration:none;">🍮</a>
       </span>
       <span style="{{cssReset}};color:#505050;font-size:x-small;">{{shortDesc}}</span>
     {{/isShort}}
