@@ -81,9 +81,6 @@ In order to import this dictionary data, choose the options below:
 | Format of dictionary data        | JSON            |
 | Choose file                      | dictionary.json |
 
-And click the "LOAD" button.
-
-<kbd><img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/01-webstar-settings.png" width="400"></kbd>
 
 ## RYAKUGORO
 
