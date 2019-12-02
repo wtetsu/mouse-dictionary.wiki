@@ -2,12 +2,12 @@
 
 ## Summary
 
-| Dictionary                                             | Remarks      | Load settings      | License                   |
-| ------------------------------------------------------ | ------------ | ------------------ | ------------------------- |
-| [英辞郎(EIJIRO)](https://booth.pm/ja/items/777563)     | 英日(EN-JA ) | Shift-JIS + EIJIRO | Need to buy               |
-| [EDICT](https://mouse-dictionary.netlify.com/data/)    | 日英(JA-EN)  | UTF-8 + TSV        | CC BY-SA 3.0              |
-| [Webster](https://github.com/matthewreagan/WebstersEnglishDictionary)      | 英英(EN-EN ) | UTF-8 + JSON       | Project Gutenberg License |
-| [略語郎(RYAKUGORO)](https://booth.pm/ja/items/1547490) | 英日(EN-JA ) | Shift-JIS + EIJIRO | Need to buy               |
+| Dictionary                                                            | Remarks      | Load settings      | License                   |
+| --------------------------------------------------------------------- | ------------ | ------------------ | ------------------------- |
+| [英辞郎(EIJIRO)](https://booth.pm/ja/items/777563)                    | 英日(EN-JA ) | Shift-JIS + EIJIRO | Need to buy               |
+| [EDICT](https://mouse-dictionary.netlify.com/data/)                   | 日英(JA-EN)  | UTF-8 + TSV        | CC BY-SA 3.0              |
+| [Webster](https://github.com/matthewreagan/WebstersEnglishDictionary) | 英英(EN-EN ) | UTF-8 + JSON       | Project Gutenberg License |
+| [略語郎(RYAKUGORO)](https://booth.pm/ja/items/1547490)                | 英日(EN-JA ) | Shift-JIS + EIJIRO | Need to buy               |
 
 ## EIJIRO
 
@@ -29,7 +29,7 @@ In order to import this dictionary data, choose the options below:
 | -------------------------------- | ---------------- |
 | Character set of dictionary data | Shift-JIS        |
 | Format of dictionary data        | EIJIRO text data |
-| Choose file                      | EIJIRO-1445.TXT  |
+| Choose file                      | EIJIRO-1448.TXT  |
 
 <kbd><img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/01-eijiro-settings.png" width="500"></kbd>
 
@@ -53,6 +53,11 @@ Japanese-English Dictionary data.
 
 https://mouse-dictionary.netlify.com/data/
 
+| Option                           | Value           |
+| -------------------------------- | --------------- |
+| Character set of dictionary data | UTF-8           |
+| Format of dictionary data        | TSV             |
+| Choose file                      | EIJIRO-1448.TXT |
 
 ## Webster's Unabridged English Dictionary
 
@@ -86,8 +91,16 @@ English-Japanese abbreviations and acronyms dictionary.
 
 https://booth.pm/ja/items/1547490
 
+---
+
+In order to import this data, choose the options below:
+
+| Option                           | Value            |
+| -------------------------------- | ---------------- |
+| Character set of dictionary data | Shift-JIS        |
+| Format of dictionary data        | EIJIRO text data |
+| Choose file                      | RYAKU144.TXT     |
 
 ## Other dictionary data
 
 Let me know if you know great dictionary data!
-
