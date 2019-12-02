@@ -11,7 +11,7 @@
 
 ## EIJIRO
 
-English-Japanese Dictionary data
+English-Japanese Dictionary data.
 
 One of the recommendations is "EIJIRO", which contains a large number of words and phrases!
 
@@ -46,6 +46,13 @@ Finished.
 You can now look up phrases at blazing fast speeds without any trouble.
 
 <kbd><img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/01-dict-eijiro.gif" width="700"></kbd>
+
+## EDict
+
+Japanese-English Dictionary data.
+
+https://mouse-dictionary.netlify.com/data/
+
 
 ## Webster's Unabridged English Dictionary
 
