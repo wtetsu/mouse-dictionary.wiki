@@ -53,11 +53,11 @@ Japanese-English Dictionary data.
 
 https://mouse-dictionary.netlify.com/data/
 
-| Option                           | Value           |
-| -------------------------------- | --------------- |
-| Character set of dictionary data | UTF-8           |
-| Format of dictionary data        | TSV             |
-| Choose file                      | EIJIRO-1448.TXT |
+| Option                           | Value          |
+| -------------------------------- | -------------- |
+| Character set of dictionary data | UTF-8          |
+| Format of dictionary data        | TSV            |
+| Choose file                      | ja_en_utf8.tsv |
 
 ## Webster's Unabridged English Dictionary
 
@@ -80,7 +80,6 @@ In order to import this dictionary data, choose the options below:
 | Character set of dictionary data | UTF-8           |
 | Format of dictionary data        | JSON            |
 | Choose file                      | dictionary.json |
-
 
 ## RYAKUGORO
 
