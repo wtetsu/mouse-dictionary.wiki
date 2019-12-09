@@ -8,7 +8,7 @@
 ### 2. click "Open settings".
 
 <kbd>
-<img src="https://user-images.githubusercontent.com/515948/70422261-caf66b00-1aae-11ea-8783-3267286d5032.png"/>
+<img src="https://user-images.githubusercontent.com/515948/70423414-c6cb4d00-1ab0-11ea-86e0-d9427caee11d.png"/>
 </kbd>
 
 ----
