@@ -1,4 +1,4 @@
-# Export settings
+# Export and import settings
 
 If you want to backup or share your settings, you can export your settings as plain text.
 
