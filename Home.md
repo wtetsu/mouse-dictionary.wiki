@@ -24,6 +24,6 @@ Here are some user manuals
 </kbd>
 
 Others:
-* [Export settings](Export-settings)
+* [Export and import settings](Export-and-import-settings)
 * [Factory reset](Factory-reset)
 
