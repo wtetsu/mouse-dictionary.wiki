@@ -12,7 +12,7 @@ Mouse Dictionary is a blazing fast dictionary for language learners.
 
 ---
 
-Here are the user manuals
+Here are some user manuals
 * [Getting started](Getting-started)
 * [Advanced features](Advanced-features)
 * [HTML templates](HTML-templates)
@@ -22,3 +22,8 @@ Here are the user manuals
 <kbd>
 <img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/01-dict-eijiro.gif" width="700">
 </kbd>
+
+Others:
+* [Factory reset](Factory-reset)
+* [Export settings](Export-settings)
+
