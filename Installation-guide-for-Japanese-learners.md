@@ -2,6 +2,9 @@
 
 Mouse Dictionary is a super-fast dictionary for Chrome.
 
+<kbd><img src="https://user-images.githubusercontent.com/515948/72264519-3ad3b480-365e-11ea-832e-175bf00010ef.gif" width="500"></kbd>
+
+
 This is a step-by-step guild to setup Mouse Dictionary.
 
 ## Install extension
