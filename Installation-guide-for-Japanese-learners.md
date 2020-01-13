@@ -13,7 +13,7 @@ Mouse Dictionary is a super-fast dictionary for Chrome.
 
 
 
-This is a step-by-step guild to setup Mouse Dictionary.
+This is a step-by-step guide to setup Mouse Dictionary.
 
 ## Install extension
 
