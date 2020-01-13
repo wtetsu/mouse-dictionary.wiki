@@ -2,7 +2,15 @@
 
 Mouse Dictionary is a super-fast dictionary for Chrome.
 
-<kbd><img src="https://user-images.githubusercontent.com/515948/72264519-3ad3b480-365e-11ea-832e-175bf00010ef.gif" width="500"></kbd>
+1. Super fast
+1. Detect phrases in text intelligently
+1. You can import your own text data
+1. Customizable display
+
+<kbd>
+<img src="https://user-images.githubusercontent.com/515948/72265110-44115100-365f-11ea-960f-e7858089ac32.gif" width="600">
+</kbd>
+
 
 
 This is a step-by-step guild to setup Mouse Dictionary.
@@ -65,6 +73,11 @@ Choose options like this:
 
 And click the "LOAD" button.
 
+Now Japanese-English is ready!
+
+<kbd>
+<img src="https://user-images.githubusercontent.com/515948/72265110-44115100-365f-11ea-960f-e7858089ac32.gif" width="600">
+</kbd>
 
 # Next step for advanced users...
 
