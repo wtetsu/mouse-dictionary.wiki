@@ -46,18 +46,21 @@ Get ja_en_utf8.tsv from here.
 
 https://mouse-dictionary.netlify.com/data/
 
-And, import it from the option screen.
+And, import it from the options screen.
 
 <kbd>
 <img src="https://user-images.githubusercontent.com/515948/72263293-efb8a200-365b-11ea-9146-6368a9b52d3f.png" width="500">
 </kbd>
 
+Choose options like this:
 
 | Option                           | Value          |
 | -------------------------------- | -------------- |
 | Character set of dictionary data | UTF-8          |
 | Format of dictionary data        | TSV            |
 | Choose file                      | ja_en_utf8.tsv |
+
+And click the "LOAD" button.
 
 
 # Next step for advanced users...
