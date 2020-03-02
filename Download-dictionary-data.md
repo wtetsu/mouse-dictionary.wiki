@@ -13,7 +13,7 @@
 
 English-Japanese Dictionary data.
 
-One of the recommendations is "EIJIRO", which contains a large number of words and phrases!
+One of the recommendations is "EIJIRO", that contains a large number of words and phrases!
 
 You can buy the data for 486 yen, which is less than \$5!
 
