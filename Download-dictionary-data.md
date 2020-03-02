@@ -15,7 +15,7 @@ English-Japanese Dictionary data.
 
 One of the recommendations is "EIJIRO", that contains a large number of words and phrases!
 
-You can buy the data for 486 yen, that is less than \$5!
+You can buy the data for 486 yen, that is cheaper than \$5!
 
 https://booth.pm/ja/items/777563
 
