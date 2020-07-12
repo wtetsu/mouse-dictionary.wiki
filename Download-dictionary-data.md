@@ -10,6 +10,13 @@
 | [Webster](https://github.com/matthewreagan/WebstersEnglishDictionary) | 英英(EN-EN ) | UTF-8 + JSON       | Project Gutenberg License |
 | [略語郎(RYAKUGORO)](https://booth.pm/ja/items/1547490)                | 英日(EN-JA ) | Shift-JIS + EIJIRO | Need to buy               |
 
+
+My recommendation: 英辞郎(EIJIRO)
+If you need 日英(JA-EN) too, try 和英辞郎 too.
+
+For Japanease learners, EDICT woudl be good because it includes Kanji and Kana data.
+
+
 ## EIJIRO
 
 English-Japanese Dictionary data.
