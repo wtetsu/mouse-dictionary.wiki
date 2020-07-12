@@ -5,6 +5,7 @@
 | Dictionary                                                            | Remarks      | Load settings      | License                   |
 | --------------------------------------------------------------------- | ------------ | ------------------ | ------------------------- |
 | [英辞郎(EIJIRO)](https://booth.pm/ja/items/777563)                    | 英日(EN-JA ) | Shift-JIS + EIJIRO | Need to buy               |
+| [和英辞郎](https://edp.booth.pm/items/2066537)                        | 日英(JA-EN)  | Shift-JIS + EIJIRO  | Need to buy              |
 | [EDICT](https://mouse-dictionary.netlify.com/data/)                   | 日英(JA-EN)  | UTF-8 + TSV        | CC BY-SA 3.0              |
 | [Webster](https://github.com/matthewreagan/WebstersEnglishDictionary) | 英英(EN-EN ) | UTF-8 + JSON       | Project Gutenberg License |
 | [略語郎(RYAKUGORO)](https://booth.pm/ja/items/1547490)                | 英日(EN-JA ) | Shift-JIS + EIJIRO | Need to buy               |
