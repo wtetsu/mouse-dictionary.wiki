@@ -1,5 +1,3 @@
-# Download dictionary data
-
 Enhance your Mouse Dictionary!
 
 <kbd><img src="https://user-images.githubusercontent.com/515948/89191853-7cb64f00-d5de-11ea-9c62-7cdc374b19d4.gif" width="540" height="364" /></kbd>
