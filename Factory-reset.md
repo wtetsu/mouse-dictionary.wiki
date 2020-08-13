@@ -20,5 +20,6 @@ Click **"RESET TO DEFAULT"**.
 Don't forget to **"SAVE SETTINGS"** after that.
 
 <kbd>
-<img src="https://user-images.githubusercontent.com/515948/70421973-3e4bad00-1aae-11ea-9cba-7b5932567328.png"/>
+<img src="https://user-images.githubusercontent.com/515948/90152554-e4308380-ddc2-11ea-8e46-d06b9009faa6.png"/>
 </kbd>
+
