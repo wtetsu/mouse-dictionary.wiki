@@ -64,9 +64,33 @@ You can now look up phrases at blazing fast speeds without any trouble.
 
 <kbd><img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/01-dict-eijiro.gif" width="700"></kbd>
 
+## 和英辞郎(WAEIJIRO)
+
+Japanese-English data.
+
+https://booth.pm/ja/items/2066537
+
+| Option                           | Value            |
+| -------------------------------- | ---------------- |
+| Character set of dictionary data | Shift-JIS        |
+| Format of dictionary data        | EIJIRO text data |
+| Choose file                      | WAEIJI-1448.TXT  |
+
+## 略語郎(RYAKUGORO)
+
+English-Japanese abbreviations and acronyms dictionary.
+
+https://booth.pm/ja/items/1547490
+
+| Option                           | Value            |
+| -------------------------------- | ---------------- |
+| Character set of dictionary data | Shift-JIS        |
+| Format of dictionary data        | EIJIRO text data |
+| Choose file                      | RYAKU144.TXT     |
+
 ## EDict
 
-Japanese-English Dictionary data.
+Japanese-English Dictionary data that includes Kanji and Kana data.
 
 https://mouse-dictionary.netlify.com/data/
 
@@ -98,21 +122,6 @@ In order to import this dictionary data, choose the options below:
 | Format of dictionary data        | JSON            |
 | Choose file                      | dictionary.json |
 
-## RYAKUGORO
-
-English-Japanese abbreviations and acronyms dictionary.
-
-https://booth.pm/ja/items/1547490
-
----
-
-In order to import this data, choose the options below:
-
-| Option                           | Value            |
-| -------------------------------- | ---------------- |
-| Character set of dictionary data | Shift-JIS        |
-| Format of dictionary data        | EIJIRO text data |
-| Choose file                      | RYAKU144.TXT     |
 
 ## Other dictionary data
 
