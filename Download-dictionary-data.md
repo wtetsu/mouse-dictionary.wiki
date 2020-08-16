@@ -7,7 +7,7 @@
 | Dictionary                                                            | Remarks      | Load settings      | License                   |
 | --------------------------------------------------------------------- | ------------ | ------------------ | ------------------------- |
 | [英辞郎(EIJIRO)](https://booth.pm/ja/items/777563)                    | 英日(EN-JA ) | Shift-JIS + EIJIRO | Need to buy               |
-| [和英辞郎(WAEIJIRO)](https://edp.booth.pm/items/2066537)                        | 日英(JA-EN)  | Shift-JIS + EIJIRO  | Need to buy              |
+| [和英辞郎(WAEIJIRO)](https://edp.booth.pm/items/2066537)              | 日英(JA-EN)  | Shift-JIS + EIJIRO  | Need to buy              |
 | [略語郎(RYAKUGORO)](https://booth.pm/ja/items/1547490)                | 英日(EN-JA ) | Shift-JIS + EIJIRO | Need to buy               |
 | [EDICT](https://mouse-dictionary.netlify.com/data/)                   | 日英(JA-EN)  | UTF-8 + TSV        | CC BY-SA 3.0              |
 | [Webster](https://github.com/matthewreagan/WebstersEnglishDictionary) | 英英(EN-EN ) | UTF-8 + JSON       | Project Gutenberg License |
@@ -20,9 +20,6 @@ For English learners:
 
 For Japanese learners:
 * **EDICT** is would be good for you because of its Kanji and Kana data.
-
-
-
 
 
 
@@ -70,6 +67,9 @@ Japanese-English data.
 
 https://booth.pm/ja/items/2066537
 
+<kbd><img src="https://user-images.githubusercontent.com/515948/90337242-20aaec00-e01c-11ea-89d1-d800e1572ded.png" width="400"></kbd>
+
+
 | Option                           | Value            |
 | -------------------------------- | ---------------- |
 | Character set of dictionary data | Shift-JIS        |
@@ -81,6 +81,9 @@ https://booth.pm/ja/items/2066537
 English-Japanese abbreviations and acronyms dictionary.
 
 https://booth.pm/ja/items/1547490
+
+<kbd><img src="https://user-images.githubusercontent.com/515948/90337304-93b46280-e01c-11ea-816f-152131ebdbbd.png" width="400"></kbd>
+
 
 | Option                           | Value            |
 | -------------------------------- | ---------------- |
