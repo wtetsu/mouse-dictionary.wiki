@@ -16,7 +16,7 @@
 
 For English learners:
 * **英辞郎(EIJIRO)** is recommended because of its a large number of words and idioms.
-* If you need Japanese-English, **和英辞郎(WAEIJIRO)** is also great.
+* If you need Japanese-English, importing **和英辞郎(WAEIJIRO)** or **EDICT** is also recommended.
 
 For Japanese learners:
 * **EDICT** is would be good for you because of its Kanji and Kana data.
