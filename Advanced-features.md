@@ -7,7 +7,7 @@ You can set customizable shortcut keys. If you are a right-handed mouse user, yo
 <kbd><img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/02-shortcut.png" width="600"></kbd>
 
 
-# Maneuver the window
+# Place the window
 
 ## Lock the display
 If you select some text, the display in the Mouse Dictionary window is locked. Double-click the window so that you can drag and select text in the window.
@@ -17,6 +17,13 @@ This behavior is useful for:
 - copying the text in the Mouse Dictionary window
 
 <kbd><img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/02-lock.gif" width="600"></kbd>
+
+
+## Auto-snap (Shift + move)
+
+<kbd><img src="https://user-images.githubusercontent.com/515948/104095570-e8fa5480-52da-11eb-8ff9-b5e68c5e476e.gif" width="600"></kbd>
+
+
 
 ## Jump to corners of the browser
 Double-click the edges of the window.
