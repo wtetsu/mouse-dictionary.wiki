@@ -31,25 +31,11 @@ Double-click the edges of the window.
 <kbd><img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/02-jump.gif" width="600"></kbd>
 
 # Read PDF files
-You can use Mouse Dictionary even in PDF documents, with little effort!
 
-There are several ways.
+Mouse Dictionary supports PDF documents.
 
-- PDF.js demo site
-- Dropbox
-- Google document
+<kbd><img src="https://user-images.githubusercontent.com/515948/89751418-f1234d80-db0a-11ea-8679-13c50408c06a.gif" width="600"></kbd>
 
-## PDF.js demo site
-Open the PDF.js demo site.
-https://mozilla.github.io/pdf.js/web/viewer.html
-
-Upload a PDF file and open it.
-
-## Dropbox
-Upload a PDF file and open it via the Dropbox web interface.
-
-## Google document
-Upload a PDF file to the site, and open as a Google document.
 
 # Customization(basics)
 From the options screen, you can easily customize basic settings.
