@@ -1,3 +1,5 @@
+<kbd><img src="https://user-images.githubusercontent.com/515948/109990131-75118100-7d4c-11eb-8136-dda07790d4b0.png" width="150"></kbd>
+
 # Enhance your Mouse Dictionary!
 
 <kbd><img src="https://user-images.githubusercontent.com/515948/89191853-7cb64f00-d5de-11ea-9c62-7cdc374b19d4.gif" width="540" height="364" /></kbd>
