@@ -1,3 +1,5 @@
+<kbd><img src="https://user-images.githubusercontent.com/515948/109988417-d89aaf00-7d4a-11eb-93c5-b9f3c5a954c3.png" width="150"></kbd>
+
 Open: `chrome://extensions/shortcuts`
 
 You can assign a keyboard shortcut to invoke Mouse Dictionary. 
