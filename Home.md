@@ -1,4 +1,4 @@
-<img src="https://github.com/wtetsu/mouse-dictionary/blob/images/logo.png?raw=true" width="500" />
+<img src="https://github.com/wtetsu/mouse-dictionary/blob/images/logo.png?raw=true" width="350" />
 
 ----
 
