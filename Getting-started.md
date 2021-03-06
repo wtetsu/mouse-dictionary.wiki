@@ -1,3 +1,5 @@
+<img src="https://user-images.githubusercontent.com/515948/110199328-42c26980-7e9b-11eb-979d-1abe58da1bd7.png" width="250" />
+
 # Install Mouse Dictionary
 
 - [For Chrome](https://chrome.google.com/webstore/detail/mouse-dictionary/dnclbikcihnpjohihfcmmldgkjnebgnj)
