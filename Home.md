@@ -1,8 +1,12 @@
+<img src="https://github.com/wtetsu/mouse-dictionary/blob/images/logo.png?raw=true" width="500" />
+
+----
+
 - [Chrome拡張の高速な英語辞書ツールをつくりました](https://qiita.com/wtetsu/items/c43232c6c44918e977c9)(A Japanese tutorial)
 
 ----
 
-Mouse Dictionary is a blazing fast dictionary for language learners.
+Mouse Dictionary is a super fast dictionary for language learners.
 
 1. Super fast
 1. Detect phrases in text intelligently
