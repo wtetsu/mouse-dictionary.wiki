@@ -1,3 +1,6 @@
+<kbd><img src="https://user-images.githubusercontent.com/515948/112871915-b94d3280-90fa-11eb-9a52-caae723246c6.png" width="150" /></kbd>
+
+
 ## Scroll long content
 
 Select words and scroll with mouse.
