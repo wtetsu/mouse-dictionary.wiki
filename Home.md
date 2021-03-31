@@ -18,9 +18,9 @@ Mouse Dictionary is a super fast dictionary for language learners.
 
 Here are some user manuals
 * [Getting started](Getting-started)
-* [Advanced features](Advanced-features)
-* [HTML templates](HTML-templates)
 * [Download dictionary data](Download-dictionary-data)
+* [HTML templates](HTML-templates)
+
 ---
 
 <kbd>
