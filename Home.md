@@ -18,16 +18,22 @@ Mouse Dictionary is a super fast dictionary for language learners.
 
 Here are some user manuals
 * [Getting started](Getting-started)
-* [Download dictionary data](Download-dictionary-data)
-* [HTML templates](HTML-templates)
+* [Window manipulation](Window-manipulation)
+* [Keyboard shortcuts](Keyboard-shortcuts)
 
 ---
+
+* [Download dictionary data](Download-dictionary-data)
 
 <kbd>
 <img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/01-dict-eijiro.gif" width="700">
 </kbd>
 
+----
+
 Others:
 * [Export and import settings](Export-and-import-settings)
 * [Factory reset](Factory-reset)
+* [HTML templates](HTML-templates)
+
 
