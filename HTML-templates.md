@@ -58,7 +58,7 @@ For example, these can accelerate your language learning dramatically:
         <a href="https://www.google.com/search?tbm=isch&amp;q={{head}}" target="_blank" style="text-decoration:none;color:{{headFontColor}}">{{head}}</a>
         <a href="http://www.freecollocation.com/search?word={{head}}" target="_blank" style="text-decoration:none;">🍪</a>
         <a href="https://www.thesaurus.com/browse/{{head}}" target="_blank" style="text-decoration:none;">🍩</a>
-        <a href="https://skell.sketchengine.co.uk/run.cgi/wordsketch?lpos=&amp;query={{head}}" target="_blank" style="text-decoration:none;">🍮</a>
+        <a href="https://skell.sketchengine.eu/#result?lang=en&f=concordance&query={{head}}" target="_blank" style="text-decoration:none;">🍮</a>
       </span>
       <br/>
       <span style="{{cssReset}};font-size:{{descFontSize}};color:{{descFontColor}};">
@@ -70,7 +70,7 @@ For example, these can accelerate your language learning dramatically:
         <a href="https://www.google.com/search?tbm=isch&amp;q={{head}}" target="_blank" style="text-decoration:none;color:{{headFontColor}};">{{head}}</a>
         <a href="http://www.freecollocation.com/search?word={{head}}" target="_blank" style="text-decoration:none;">🍪</a>
         <a href="https://www.thesaurus.com/browse/{{head}}" target="_blank" style="text-decoration:none;">🍩</a>
-        <a href="https://skell.sketchengine.co.uk/run.cgi/wordsketch?lpos=&amp;query={{head}}" target="_blank" style="text-decoration:none;">🍮</a>
+        <a href="https://skell.sketchengine.eu/#result?lang=en&f=concordance&query={{head}}" target="_blank" style="text-decoration:none;">🍮</a>
       </span>
       <span style="{{cssReset}};color:#505050;font-size:x-small;">{{shortDesc}}</span>
     {{/isShort}}
