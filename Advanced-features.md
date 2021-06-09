@@ -3,9 +3,9 @@
 
 [⌨️Keyboard shortcuts](https://github.com/wtetsu/mouse-dictionary/wiki/Keyboard-shortcuts)
 
-[📜HTML template](https://github.com/wtetsu/mouse-dictionary/wiki/HTML-templates)
-
 [🔲Window manipulation](https://github.com/wtetsu/mouse-dictionary/wiki/Window-manipulation)
+
+[📜HTML template](https://github.com/wtetsu/mouse-dictionary/wiki/HTML-templates)
 
 [⚙️Export and import settings](https://github.com/wtetsu/mouse-dictionary/wiki/Export-and-import-settings)
 
