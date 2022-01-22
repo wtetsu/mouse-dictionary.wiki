@@ -2,8 +2,8 @@
 
 Open "advanced settings" in the options screen, and change "Description" in "HTML templates" section.
 
-Mouse Dictionary employes [mustache](http://mustache.github.io/mustache.5.html) style template
-(It internally uses [Hogan.js](http://twitter.github.io/hogan.js/))
+Mouse Dictionary emploies [mustache](http://mustache.github.io/mustache.5.html) style template
+(It internally uses [mustache.js](https://github.com/janl/mustache.js))
 
 In order to customize the templates, some knowledge of HTML is required. I offer some useful examples here, which you can use them just by copy-paste.
 
