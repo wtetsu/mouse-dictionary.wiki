@@ -33,6 +33,7 @@ For example, these can accelerate your language learning dramatically:
       <span style="{{cssReset}};font-size:{{descFontSize}};color:{{descFontColor}};">
         {{{desc}}}
       </span>
+      <span style="cursor:pointer;visibility:hidden;" data-md-pronunciation="{{head}}" data-md-hovervisible>🔊</span>
     {{/isShort}}
     {{#isShort}}
       <span style="{{cssReset}};font-size:{{headFontSize}};font-weight:bold;color:{{headFontColor}}">
@@ -64,6 +65,7 @@ For example, these can accelerate your language learning dramatically:
       <span style="{{cssReset}};font-size:{{descFontSize}};color:{{descFontColor}};">
         {{{desc}}}
       </span>
+      <span style="cursor:pointer;visibility:hidden;" data-md-pronunciation="{{head}}" data-md-hovervisible>🔊</span>
     {{/isShort}}
     {{#isShort}}
       <span style="{{cssReset}};font-size:{{headFontSize}};font-weight:bold;">
