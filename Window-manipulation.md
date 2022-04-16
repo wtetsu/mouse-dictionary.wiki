@@ -7,6 +7,11 @@ Select words and scroll with mouse.
 
 <kbd><img src="https://user-images.githubusercontent.com/515948/112869335-ffed5d80-90f7-11eb-95e4-84a45b75ee70.gif" width="600" /></kbd>
 
+You can also set up keyboard shortcuts for scrolling.
+
+<kbd><img src="https://user-images.githubusercontent.com/515948/163664215-1d66c3ec-776e-4ba0-a4f2-f8e934c23633.png" width="600" /></kbd>
+
+
 ## Auto-snap (Shift + move)
 
 <kbd><img src="https://user-images.githubusercontent.com/515948/104095570-e8fa5480-52da-11eb-8ff9-b5e68c5e476e.gif" width="600"></kbd>
