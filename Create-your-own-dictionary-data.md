@@ -1,7 +1,7 @@
 
 # TSV
 
-The format of each line is simple: `word<tab>meaning`
+The format is simple: `word<tab>meaning`
 
 
 ```tsv
@@ -23,6 +23,9 @@ That's all.
 
 # JSON
 
+The format is simple: `"word": "meaning"`
+
+
 ```
 {
   "word1": "this is word1",
@@ -31,6 +34,7 @@ That's all.
 }
 ```
 
+Import it.
 
 <img src="https://user-images.githubusercontent.com/515948/164968269-ea23b8e8-a7ae-43d1-80ec-d26263fc9280.png" width="500" />
 
