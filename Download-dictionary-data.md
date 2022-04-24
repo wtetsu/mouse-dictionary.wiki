@@ -128,6 +128,13 @@ In order to import this dictionary data, choose the options below:
 | Choose file                      | dictionary.json |
 
 
+## Your own dictionary
+
+You can import your own dictionary daya.
+
+* [Create your own dictionary data](Create-your-own-dictionary-data)
+
+
 ## Other dictionary data
 
 Let me know if you know great dictionary data!
