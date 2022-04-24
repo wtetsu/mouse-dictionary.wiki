@@ -130,7 +130,7 @@ In order to import this dictionary data, choose the options below:
 
 ## Your own dictionary
 
-You can import your own dictionary daya.
+You can import your own dictionary data.
 
 * [Create your own dictionary data](Create-your-own-dictionary-data)
 
