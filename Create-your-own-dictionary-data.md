@@ -1,4 +1,6 @@
 
+![dictionary](https://user-images.githubusercontent.com/515948/164968515-8fd96300-1141-4901-aa10-a5abf1558ef4.png)
+
 # TSV
 
 The format is simple: `word<tab>meaning`
