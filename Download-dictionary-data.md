@@ -17,7 +17,7 @@
 ----
 
 For English learners:
-* **英辞郎(EIJIRO)** is recommended because of its a large number of words and idioms.
+* **英辞郎(EIJIRO)** has a large vocabulary and is recommended to many users seeking an English-Japanese dictionary.
 * If you need Japanese-English, importing **和英辞郎(WAEIJIRO)** or **EDICT** is also recommended.
 
 For Japanese learners:
@@ -27,15 +27,14 @@ For Japanese learners:
 
 ## EIJIRO
 
-English-Japanese Dictionary data.
+English-Japanese data.
 
-One of the recommendations is "EIJIRO", that contains a large number of words and phrases!
-
-You can buy the data for 486 yen, that is cheaper than \$5!
+Eijiro has a large English-to-Japanese vocabulary and is recommended for many users seeking an English-Japanese dictionary.
+You can buy the data for 486 yen (cheap!)
 
 https://booth.pm/ja/items/777563
 
-Buy and download it. Extract the zip file so that you can get the file EIJIRO-1445.TXT.
+Buy and download it. Extract the zip file so that you can get the file EIJIRO-1448.TXT.
 
 ---
 
