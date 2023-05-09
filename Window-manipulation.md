@@ -3,11 +3,11 @@
 
 ## Scroll long content
 
-Select words and scroll with mouse.
+Select words and scroll using mouse.
 
 <kbd><img src="https://user-images.githubusercontent.com/515948/112869335-ffed5d80-90f7-11eb-95e4-84a45b75ee70.gif" width="600" /></kbd>
 
-You can also set up keyboard shortcuts for scrolling.
+You can also configure keyboard shortcuts for scrolling.
 
 <kbd><img src="https://user-images.githubusercontent.com/515948/163664215-1d66c3ec-776e-4ba0-a4f2-f8e934c23633.png" width="600" /></kbd>
 
