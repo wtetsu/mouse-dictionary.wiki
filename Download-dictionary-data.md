@@ -21,7 +21,7 @@ For English learners:
 * If you need Japanese-English, importing **和英辞郎(WAEIJIRO)** or **EDICT** is also recommended.
 
 For Japanese learners:
-* **EDICT** is would be good for you because of its Kanji and Kana data.
+* **EDICT** would be good for you because of its Kanji and Kana data.
 
 
 
@@ -29,7 +29,7 @@ For Japanese learners:
 
 English-Japanese data.
 
-Eijiro has a large English-to-Japanese vocabulary and is recommended for many users seeking an English-Japanese dictionary.
+EIJIRO has a large English-to-Japanese vocabulary and is recommended for many users seeking an English-Japanese dictionary.
 You can buy the data for 486 yen (cheap!)
 
 https://booth.pm/ja/items/777563
