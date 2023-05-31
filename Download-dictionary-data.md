@@ -8,9 +8,9 @@
 
 | Dictionary                                                            | Remarks      | Load settings      | License                   |
 | --------------------------------------------------------------------- | ------------ | ------------------ | ------------------------- |
-| [英辞郎(EIJIRO)](https://booth.pm/ja/items/777563)                    | 英日(EN-JA ) | Shift-JIS + EIJIRO | Need to buy               |
-| [和英辞郎(WAEIJIRO)](https://edp.booth.pm/items/2066537)              | 日英(JA-EN)  | Shift-JIS + EIJIRO  | Need to buy              |
-| [略語郎(RYAKUGORO)](https://booth.pm/ja/items/1547490)                | 英日(EN-JA ) | Shift-JIS + EIJIRO | Need to buy               |
+| [英辞郎(EIJIRO)](https://booth.pm/ja/items/777563)                    | 英日(EN-JA ) | Shift-JIS + EIJIRO | Purchase Required         |
+| [和英辞郎(WAEIJIRO)](https://edp.booth.pm/items/2066537)              | 日英(JA-EN)  | Shift-JIS + EIJIRO | Purchase Required         |
+| [略語郎(RYAKUGORO)](https://booth.pm/ja/items/1547490)                | 英日(EN-JA ) | Shift-JIS + EIJIRO | Purchase Required         |
 | [EDICT](https://mouse-dictionary.netlify.com/data/)                   | 日英(JA-EN)  | UTF-8 + TSV        | CC BY-SA 3.0              |
 | [Webster](https://github.com/matthewreagan/WebstersEnglishDictionary) | 英英(EN-EN ) | UTF-8 + JSON       | Project Gutenberg License |
 
@@ -27,18 +27,17 @@ For Japanese learners:
 
 ## EIJIRO
 
-English-Japanese data.
+This English-Japanese database boasts a wide-ranging English-to-Japanese vocabulary.
 
-EIJIRO has a large English-to-Japanese vocabulary and is recommended for many users seeking an English-Japanese dictionary.
-You can buy the data for 486 yen (cheap!)
+You can purchase the data for a very reasonable price of 486 yen!
 
 https://booth.pm/ja/items/777563
 
-Buy and download it. Extract the zip file so that you can get the file EIJIRO-1448.TXT.
+After purchasing, download and extract the zip file to access the EIJIRO-1448.TXT file.
 
 ---
 
-In order to import this dictionary data, choose the options below:
+To import this dictionary data, choose the following options:
 
 | Option                           | Value            |
 | -------------------------------- | ---------------- |
@@ -50,7 +49,7 @@ In order to import this dictionary data, choose the options below:
 
 And click the "LOAD" button.
 
-It takes some time...
+Please note that loading might take some time...
 
 <kbd><img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/01-eijiro-importing.png" width="500"></kbd>
 
@@ -58,7 +57,7 @@ Finished.
 
 <kbd><img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/01-eijiro-imported.png" width="500"></kbd>
 
-You can now look up phrases at blazing fast speeds without any trouble.
+You can now access extensive dictionary data at extreme speed!
 
 <kbd><img src="https://github.com/wtetsu/mouse-dictionary/blob/images/wiki/01-dict-eijiro.gif" width="700"></kbd>
 
@@ -70,6 +69,7 @@ https://booth.pm/ja/items/2066537
 
 <kbd><img src="https://user-images.githubusercontent.com/515948/90337242-20aaec00-e01c-11ea-89d1-d800e1572ded.png" width="400"></kbd>
 
+To import this dictionary data, choose the following options:
 
 | Option                           | Value            |
 | -------------------------------- | ---------------- |
@@ -85,6 +85,7 @@ https://booth.pm/ja/items/1547490
 
 <kbd><img src="https://user-images.githubusercontent.com/515948/90337304-93b46280-e01c-11ea-816f-152131ebdbbd.png" width="400"></kbd>
 
+To import this dictionary data, choose the following options:
 
 | Option                           | Value            |
 | -------------------------------- | ---------------- |
@@ -97,6 +98,8 @@ https://booth.pm/ja/items/1547490
 Japanese-English Dictionary data that includes Kanji and Kana data.
 
 https://mouse-dictionary.netlify.com/data/
+
+To import this dictionary data, choose the following options:
 
 | Option                           | Value          |
 | -------------------------------- | -------------- |
@@ -118,7 +121,7 @@ License: Project Gutenberg License
 
 ---
 
-In order to import this dictionary data, choose the options below:
+To import this dictionary data, choose the following options:
 
 | Option                           | Value           |
 | -------------------------------- | --------------- |
