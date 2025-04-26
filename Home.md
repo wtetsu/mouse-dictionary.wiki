@@ -16,7 +16,7 @@ Mouse Dictionary is a super fast dictionary for language learners.
 
 ---
 
-Here are some user manuals
+User guides:
 * [Getting started](Getting-started)
 * [Window manipulation](Window-manipulation)
 * [Keyboard shortcuts](Keyboard-shortcuts)
@@ -31,9 +31,10 @@ Here are some user manuals
 
 ----
 
-Others:
+More resources:
 * [Export and import settings](Export-and-import-settings)
 * [Factory reset](Factory-reset)
 * [HTML templates](HTML-templates)
+* [DOM Type](DOM-Type) (Dark Reader users should check here)
 
 
