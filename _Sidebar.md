@@ -3,3 +3,4 @@
 * [Advanced features](Advanced-features)
 * [HTML templates](HTML-templates)
 * [Download dictionary data](Download-dictionary-data)
+* [Dom type](dom-type)
