@@ -13,9 +13,9 @@ Selectable in Advanced Settings:
 
 ## Shadow DOM
 
-- Isolated from website styles.
-- Consistent appearance.
-- Extensions like [Dark Reader](https://chromewebstore.google.com/detail/dark-reader/eimadpbcbfnmbkopoojfekhnkhdbieeh) may not work.
+- 🛡️Isolated from website styles.
+- 🎨Consistent appearance.
+- ⚠️Extensions like [Dark Reader](https://chromewebstore.google.com/detail/dark-reader/eimadpbcbfnmbkopoojfekhnkhdbieeh) may not work.
 
 Recommended for most users.
 
@@ -28,9 +28,9 @@ Recommended for most users.
 
 ## Light DOM
 
-- Inherits website styles.
-- Compatible with [Dark Reader](https://chromewebstore.google.com/detail/dark-reader/eimadpbcbfnmbkopoojfekhnkhdbieeh).
-- May break depending on site CSS.
+- 🎭Inherits website styles.
+- 🌙Compatible with [Dark Reader](https://chromewebstore.google.com/detail/dark-reader/eimadpbcbfnmbkopoojfekhnkhdbieeh).
+- ⚠️May break depending on site CSS.
 
 Use if you want external tools to modify the appearance.
 
