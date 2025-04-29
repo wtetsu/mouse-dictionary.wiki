@@ -13,11 +13,12 @@ Selectable in Advanced Settings:
 
 ## Shadow DOM
 
+Recommended for most users.
+
 - 🛡️Isolated from website styles.
 - 🎨Consistent appearance.
 - ⚠️Extensions like [Dark Reader](https://chromewebstore.google.com/detail/dark-reader/eimadpbcbfnmbkopoojfekhnkhdbieeh) may not work.
 
-Recommended for most users.
 
 (Shadow DOM + [Dark Reader](https://chromewebstore.google.com/detail/dark-reader/eimadpbcbfnmbkopoojfekhnkhdbieeh))
 
@@ -28,11 +29,11 @@ Recommended for most users.
 
 ## Light DOM
 
+Use if you want external tools to modify the appearance.
+
 - 🎭Inherits website styles.
 - 🌙Compatible with [Dark Reader](https://chromewebstore.google.com/detail/dark-reader/eimadpbcbfnmbkopoojfekhnkhdbieeh).
 - ⚠️May break depending on site CSS.
-
-Use if you want external tools to modify the appearance.
 
 (Light DOM + [Dark Reader](https://chromewebstore.google.com/detail/dark-reader/eimadpbcbfnmbkopoojfekhnkhdbieeh))
 
