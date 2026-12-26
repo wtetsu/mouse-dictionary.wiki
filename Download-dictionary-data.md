@@ -11,7 +11,7 @@
 | [英辞郎(EIJIRO)](https://booth.pm/ja/items/777563)                    | 英日(EN-JA ) | Shift-JIS + EIJIRO | Purchase Required         |
 | [和英辞郎(WAEIJIRO)](https://edp.booth.pm/items/2066537)              | 日英(JA-EN)  | Shift-JIS + EIJIRO | Purchase Required         |
 | [略語郎(RYAKUGORO)](https://booth.pm/ja/items/1547490)                | 英日(EN-JA ) | Shift-JIS + EIJIRO | Purchase Required         |
-| [EDICT](https://mouse-dictionary.netlify.com/data/)                   | 日英(JA-EN)  | UTF-8 + TSV        | CC BY-SA 3.0              |
+| [EDICT](https://mouse-dictionary.netlify.app/data/)                   | 日英(JA-EN)  | UTF-8 + TSV        | CC BY-SA 3.0              |
 | [Webster](https://github.com/matthewreagan/WebstersEnglishDictionary) | 英英(EN-EN ) | UTF-8 + JSON       | Project Gutenberg License |
 
 ----
@@ -97,7 +97,7 @@ To import this dictionary data, choose the following options:
 
 Japanese-English Dictionary data that includes Kanji and Kana data.
 
-https://mouse-dictionary.netlify.com/data/
+https://mouse-dictionary.netlify.app/data/
 
 To import this dictionary data, choose the following options:
 

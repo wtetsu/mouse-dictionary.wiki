@@ -55,7 +55,7 @@ If you want to use Mouse Dictionary in order to read web pages in Japanese, you 
 
 Get ja_en_utf8.tsv from here.
 
-https://mouse-dictionary.netlify.com/data/
+https://mouse-dictionary.netlify.app/data/
 
 And, import it from the options screen.
 
